@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo con cotizador | GRADE A - Cash & Carry</title>
+  <meta name="description" content="Catálogo comercial de GRADE A - Cash & Carry para negocios de comida en Ciudad Juárez." />
+  <meta name="theme-color" content="#0b1018" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="catalogo-styles.css" />
+</head>
+<body>
+  <div class="page-loader" data-loader aria-hidden="true">
+    <div class="loader-panel">
+      <p class="loader-kicker">GRADE A · CASH &amp; CARRY</p>
+      <div class="loader-core" aria-hidden="true">
+        <span class="loader-orbit loader-orbit-a"></span>
+        <span class="loader-orbit loader-orbit-b"></span>
+        <div class="loader-logo-plate">
+          <div class="loader-glow"></div>
+          <img src="assets/logo-grade-a-transparent.png" alt="GRADE A - Cash & Carry" class="loader-logo" />
+        </div>
+      </div>
+      <div class="loader-copy">
+        <strong data-loader-title>Preparando plataforma comercial</strong>
+        <span data-loader-status>Sincronizando catálogo y cotizador</span>
+      </div>
+      <div class="loader-progress" aria-hidden="true"><span data-loader-progress></span></div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-shell">
+      <a href="#top" class="brand" aria-label="GRADE A">
+        <img src="assets/logo-grade-a-transparent.png" alt="GRADE A - Cash & Carry">
+      </a>
+      <nav class="site-nav">
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#productos">Productos</a>
+        <a href="#cotizar">Cotizar</a>
+        <a href="mailto:gradeacorporation@gmail.com">Contacto</a>
+      </nav>
+      <button class="quote-open header-quote" type="button" data-open-quote>
+        <span>Cotizar</span>
+        <strong data-quote-count>0</strong>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span>GRADE A</span>
+            <em>Catálogo foodservice</em>
+          </div>
+          <p class="eyebrow hero-eyebrow">Ciudad Juárez · Cash & Carry · Est. 2022</p>
+          <h1>Insumos para cocinas que no se detienen.</h1>
+          <p class="hero-lead">Revisa categorías, agrega productos y envía tu solicitud.</p>
+          <p class="hero-note">Sujeto a disponibilidad y confirmación final.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-open-quote>Pedir productos</button>
+            <a class="btn btn-secondary" href="#categorias">Ver categorías</a>
+          </div>
+          <div class="hero-proof">
+            <article><strong>Catálogo completo</strong><span>Productos organizados por categoría</span></article>
+            <article><strong>Precios estimados</strong><span>Sin pago en línea</span></article>
+            <article><strong>Pedido claro</strong><span>Resumen final antes de enviar</span></article>
+          </div>
+        </div>
+
+        <aside class="hero-video-card">
+          <div class="hero-video-frame">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/video/hero-catalogo-grade-a-poster.jpg">
+              <source src="assets/video/hero-catalogo-grade-a-safe.mp4" type="video/mp4">
+              <source src="assets/video/hero-catalogo-grade-a.webm" type="video/webm">
+            </video>
+            <div class="video-shade"></div>
+            <div class="video-caption">
+              <span>Abastecimiento foodservice</span>
+              <strong>Producto constante para operación diaria</strong>
+            </div>
+          </div>
+          <div class="hero-flow">
+            <article><span>01</span><div><strong>Abre cotizador</strong><small>Activa tu pedido cuando estés listo para cotizar.</small></div></article>
+            <article><span>02</span><div><strong>Selecciona productos</strong><small>Busca por categoría, revisa precios y ajusta cantidades.</small></div></article>
+            <article><span>03</span><div><strong>Envía solicitud</strong><small>GRADE A confirma precio, disponibilidad y entrega.</small></div></article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section controls-section">
+      <div class="container controls-shell">
+        <div class="search-block">
+          <p class="eyebrow">Buscar</p>
+          <input type="search" id="catalog-search" placeholder="Buscar producto, categoría o presentación">
+        </div>
+        <div class="sector-block">
+          <p class="eyebrow">Tipo de negocio</p>
+          <div class="sector-filters" data-sector-filters>
+            <button type="button" class="is-active" data-sector="all">Todo</button>
+            <button type="button" data-sector="pizzeria">Pizzerías</button>
+            <button type="button" data-sector="restaurante">Restaurantes</button>
+            <button type="button" data-sector="comedor">Comedores</button>
+            <button type="button" data-sector="catering">Catering</button>
+            <button type="button" data-sector="bar">Bares con cocina</button>
+            <button type="button" data-sector="cafeteria">Cafeterías</button>
+            <button type="button" data-sector="delivery">Delivery</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="como-pedir" class="section order-guide-section">
+      <div class="container">
+        <div class="order-guide-shell">
+          <div class="order-guide-copy">
+            <p class="eyebrow">Cómo pedir</p>
+            <h2>Arma tu solicitud en pocos pasos.</h2>
+            <p>Elige productos, revisa cantidades y envía tus datos.</p>
+          </div>
+          <div class="order-guide-steps" aria-label="Cómo pedir en móvil">
+            <article>
+              <span>1</span>
+              <strong>Elige categoría</strong>
+              <p>Desliza y elige una línea.</p>
+            </article>
+            <article>
+              <span>2</span>
+              <strong>Agrega productos</strong>
+              <p>Agrega productos al pedido.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <strong>Agrega y envía</strong>
+              <p>Revisa y envía.</p>
+            </article>
+          </div>
+          <button class="btn btn-primary order-guide-cta" type="button" data-open-quote>Pedir productos ahora</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="categorias" class="section category-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Categorías</p>
+          <h2>Catálogo por categoría.</h2>
+          <p>Productos organizados para comprar más rápido.</p>
+        </div>
+        <div class="category-layout">
+          <button class="nav-arrow" type="button" data-prev-category aria-label="Categoría anterior">‹</button>
+          <div class="category-rail" data-category-rail></div>
+          <button class="nav-arrow" type="button" data-next-category aria-label="Categoría siguiente">›</button>
+        </div>
+        <div class="active-category" data-active-category></div>
+      </div>
+    </section>
+
+    <section id="productos" class="section products-section">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <p class="eyebrow">Productos</p>
+            <h2 data-product-section-title>Productos destacados</h2>
+            <p data-product-section-copy>Elige una categoría y agrega productos.</p>
+          </div>
+          <button class="btn btn-primary" type="button" data-open-quote>Pedir productos</button>
+        </div>
+        <div class="product-grid" data-product-grid></div>
+        <div class="full-list-card">
+          <div>
+            <p class="eyebrow">Más opciones</p>
+            <h3 data-full-title>Productos de la categoría</h3>
+            <p>Más productos disponibles por categoría.</p>
+          </div>
+          <div class="full-list-grid" data-full-list></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cotizar" class="section quote-cta-section">
+      <div class="container quote-cta">
+        <div>
+          <p class="eyebrow">Cotización comercial</p>
+          <h2>Cotiza tus productos.</h2>
+          <p>Agrega productos, revisa cantidades y envía tus datos.</p>
+        </div>
+        <button class="btn btn-primary" type="button" data-open-quote>Pedir productos</button>
+      </div>
+    </section>
+  </main>
+
+
+  <nav class="mobile-catalog-bar" aria-label="Accesos rápidos del catálogo">
+    <a href="#top">Inicio</a>
+    <a href="#categorias">Categorías</a>
+    <button type="button" data-open-quote>Pedir</button>
+    <a href="#productos">Productos</a>
+  </nav>
+
+  <button class="quote-fab" type="button" data-open-quote aria-label="Pedir productos">
+    <span>Cotizar</span>
+    <strong data-quote-count>0</strong>
+  </button>
+
+  <div class="quote-overlay" data-quote-overlay hidden></div>
+
+  <aside class="quote-sidebar" data-quote-sidebar hidden aria-label="Cotizador comercial GRADE A">
+    <div class="quote-top">
+      <div>
+        <p class="eyebrow">Cotización comercial</p>
+        <h2>Armar pedido</h2>
+      </div>
+      <button class="quote-close" type="button" data-close-quote aria-label="Cerrar cotizador">×</button>
+    </div>
+
+    <div class="quote-steps">
+      <button type="button" class="is-active" data-step-button="products"><span>01</span><strong>Productos</strong></button>
+      <button type="button" data-step-button="details"><span>02</span><strong>Datos</strong></button>
+      <button type="button" data-step-button="confirm"><span>03</span><strong>Confirmación</strong></button>
+    </div>
+
+    <div class="quote-body">
+      <section class="quote-step is-active" data-step="products">
+        <div class="quote-message">
+          <strong>Selecciona lo que necesita tu operación.</strong>
+          <span>Busca productos, ajusta cantidades y revisa el resumen antes de enviar. No hay pago en línea.</span>
+        </div>
+
+
+        <div class="quote-category-panel">
+          <div>
+            <p class="eyebrow">Categorías con precio</p>
+            <h3>Elige una categoría para cotizar</h3>
+          </div>
+          <div class="quote-category-chips" data-quote-category-chips></div>
+        </div>
+
+        <div class="quote-filters">
+          <label>Buscar producto
+            <input type="search" data-quote-search placeholder="Ej. queso, pepperoni, caja, salsa, aceite">
+          </label>
+          <label>Categoría
+            <select data-quote-category>
+              <option value="all">Todos los productos</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="quote-catalog" data-quote-catalog></div>
+
+        <div class="selected-box">
+          <div class="selected-head">
+            <div>
+              <p class="eyebrow">Seleccionados</p>
+              <h3>Resumen de cotización</h3>
+            </div>
+            <strong data-total-units>0</strong>
+          </div>
+          <div class="selected-items" data-selected-items>
+            <span class="empty-state">Aún no hay productos seleccionados.</span>
+          </div>
+          <div class="quote-summary">
+            <div><span>Productos diferentes</span><strong data-total-lines>0</strong></div>
+            <div><span>Unidades solicitadas</span><strong data-total-units-mirror>0</strong></div>
+            <div><span>Subtotal estimado</span><strong data-total-estimate>$0.00</strong></div>
+          </div>
+        </div>
+
+        <div class="quote-actions">
+          <button class="btn btn-secondary" type="button" data-clear-quote>Limpiar cotización</button>
+          <button class="btn btn-primary" type="button" data-go-step="details">Continuar con datos</button>
+        </div>
+      </section>
+
+      <section class="quote-step" data-step="details">
+        <div class="quote-message">
+          <strong>Datos para confirmar la solicitud.</strong>
+          <span>Esta información ayuda a GRADE A a validar disponibilidad, condiciones comerciales y entrega.</span>
+        </div>
+
+        <form class="details-form" data-details-form>
+          <label>Nombre del negocio
+            <input type="text" name="business" placeholder="Ej. Pizzería / Restaurante / Comedor" required>
+          </label>
+          <label>Nombre del contacto
+            <input type="text" name="contact" placeholder="Nombre y apellido" required>
+          </label>
+          <label>Correo
+            <input type="email" name="email" placeholder="correo@negocio.com" required>
+          </label>
+          <label>Teléfono / WhatsApp
+            <input type="tel" name="phone" placeholder="Número de contacto" required>
+          </label>
+          <label>Zona de entrega
+            <input type="text" name="zone" placeholder="Zona, colonia o sucursal">
+          </label>
+          <label>Comentarios
+            <textarea name="comments" rows="3" placeholder="Horario de entrega, productos especiales o comentarios"></textarea>
+          </label>
+        </form>
+
+        <div class="quote-actions">
+          <button class="btn btn-secondary" type="button" data-go-step="products">Regresar</button>
+          <button class="btn btn-primary" type="button" data-go-step="confirm">Revisar solicitud</button>
+        </div>
+      </section>
+
+      <section class="quote-step" data-step="confirm">
+        <div class="quote-message">
+          <strong>Confirma tu solicitud.</strong>
+          <span>Al enviar, se genera una confirmación del pedido. El pago no se realiza en línea.</span>
+        </div>
+
+        <div class="confirmation-card">
+          <h3>Productos</h3>
+          <div data-confirm-items></div>
+        </div>
+
+        <div class="confirmation-card">
+          <h3>Datos del cliente</h3>
+          <div class="confirm-details" data-confirm-details></div>
+        </div>
+
+        <div class="quote-actions">
+          <button class="btn btn-secondary" type="button" data-go-step="details">Editar datos</button>
+          <button class="btn btn-primary" type="button" data-submit-quote>Enviar solicitud</button>
+        </div>
+      </section>
+
+      <section class="quote-step" data-step="sent">
+        <div class="sent-box sent-animated" data-success-animation>
+          <div class="success-stage" aria-hidden="true">
+            <div class="success-pulse"></div>
+            <div class="success-ring">
+              <svg class="success-check" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="29"></circle>
+                <path d="M18 33.5 L27.2 42 L46.5 22"></path>
+              </svg>
+            </div>
+            <div class="success-card success-card-one"></div>
+            <div class="success-card success-card-two"></div>
+            <div class="success-card success-card-three"></div>
+          </div>
+
+          <div class="sent-copy">
+            <p class="eyebrow">Solicitud registrada</p>
+            <h2>Pedido enviado para confirmación</h2>
+            <p>Tu solicitud quedó lista para revisión comercial. GRADE A confirmará precio, disponibilidad, condiciones y entrega antes de cerrar la compra.</p>
+          </div>
+
+          <div class="confirmation-flow">
+            <article>
+              <span>01</span>
+              <strong>Solicitud recibida</strong>
+            </article>
+            <article>
+              <span>02</span>
+              <strong>Revisión comercial</strong>
+            </article>
+            <article>
+              <span>03</span>
+              <strong>Confirmación final</strong>
+            </article>
+          </div>
+
+          <div class="sent-number">
+            <span>Folio de confirmación</span>
+            <strong data-order-number>GA-0000</strong>
+          </div>
+
+          <div class="confirmation-card">
+            <h3>Resumen enviado</h3>
+            <div data-sent-summary></div>
+          </div>
+
+          <div class="quote-actions">
+            <button class="btn btn-secondary" type="button" data-print-summary>Imprimir / guardar PDF</button>
+            <a class="btn btn-primary" href="mailto:gradeacorporation@gmail.com">Contactar a GRADE A</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </aside>
+
+  <div class="sticky-cta">
+    <span>Selecciona productos y solicita confirmación comercial</span>
+    <button type="button" data-open-quote>Pedir productos</button>
+  </div>
+
+  <section class="section catalog-contact-strip">
+    <div class="container catalog-contact-shell">
+      <div>
+        <p class="eyebrow">Contacto GRADE A</p>
+        <h2>Visítanos o contáctanos.</h2>
+        <p>Amapolas 3804, Altavista, 32120 Juárez, Chih. · +1 302-740-3705</p>
+      </div>
+      <div class="catalog-contact-actions">
+        <a class="btn btn-secondary" href="tel:+13027403705">Llamar</a>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir//Grade+A+Cash+%26+Carry,+Amapolas+3804,+Altavista,+32120+Ju%C3%A1rez,+Chih./@31.6841967,-106.3581531,3720m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x86e75962cf081123:0xd7a722b395ad3f90!2m2!1d-106.5006269!2d31.7518603?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Abrir mapa</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <img src="assets/logo-grade-a-transparent.png" alt="GRADE A">
+      <p>Catálogo comercial · GRADE A - Cash & Carry</p>
+    </div>
+  </footer>
+
+  <script src="catalog-data.js"></script>
+  <script src="price-data.js"></script>
+  <script src="catalogo-script.js"></script>
+</body>
+</html>

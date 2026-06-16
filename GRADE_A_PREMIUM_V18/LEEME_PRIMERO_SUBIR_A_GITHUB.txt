@@ -1,0 +1,92 @@
+GRADE A - carpeta lista para GitHub + Netlify
+
+Esta es la versión V9 corregida para móvil.
+Incluye:
+- Sitio principal completo
+- Catálogo completo
+- Videos
+- Imágenes
+- Cotizador
+- Ajustes mobile para header, cintillo, menú, catálogo y cotizador
+
+IMPORTANTE:
+1. Descomprime el ZIP.
+2. Abre la carpeta: GRADE_A_SUBIR_A_GITHUB
+3. Dentro de esa carpeta debes ver index.html.
+4. Para GitHub, sube TODO LO QUE ESTÁ DENTRO de la carpeta.
+
+La raíz de GitHub debe quedar así:
+
+index.html
+ABRE_AQUI_GRADE_A.html
+catalogo.html
+styles.css
+script.js
+main-cotizador.js
+catalog-data.js
+price-data.js
+catalogo-styles.css
+catalogo-script.js
+assets/
+netlify.toml
+_redirects
+
+NO subas el ZIP a GitHub.
+
+CONFIGURACIÓN NETLIFY:
+Build command: vacío
+Publish directory: .
+
+SI EN GITHUB QUEDA DENTRO DE CARPETA:
+Si en GitHub queda:
+GRADE_A_SUBIR_A_GITHUB/index.html
+
+entonces en Netlify:
+Publish directory: GRADE_A_SUBIR_A_GITHUB
+
+
+V10 PEDIR DESDE MÓVIL:
+- Se agregó una sección “Pedir desde el celular”.
+- Se cambió el lenguaje del catálogo para explicar que el pedido se arma en el cotizador.
+- Los botones ahora dicen “Pedir este producto” y abren el cotizador.
+- Al abrir desde una categoría/producto, el cotizador intenta mostrar esa categoría.
+- Se mejoró la barra inferior móvil del catálogo.
+- Se reforzó visualmente el botón “Agregar al pedido”.
+
+
+V11 BARRA MÓVIL:
+- Barra inferior móvil más delgada.
+- Botones más compactos pero seleccionables.
+- Se corrigió el espacio de anclaje para que los títulos no queden tapados.
+- Header móvil más delgado.
+- Cotizador/floating button reubicado para no tapar contenido.
+
+
+V12 CORRECCIÓN VISUAL MÓVIL:
+- Se eliminó la barra inferior grande que se veía pesada.
+- Se dejó el botón flotante pequeño de Cotizar.
+- Header móvil rediseñado: logo + cotizar + menú en una sola línea.
+- El menú ya no genera una tarjeta grande que tapa el hero.
+- El catálogo móvil también queda sin barra inferior pesada.
+
+
+V13 PULIDA MÓVIL:
+- Se quitó la navegación inferior pesada.
+- Header móvil compacto, sin caja grande tapando contenido.
+- Copy más claro para cliente final.
+- Catálogo móvil más legible.
+- Botones de producto llevan al cliente directo a opciones relacionadas.
+- Cotizador en móvil se abre como panel inferior para leer y agregar mejor.
+
+
+V14 COPY PULIDO:
+- Se redujo texto largo en secciones principales.
+- Se reemplazaron frases genéricas por mensajes más comerciales.
+- Se quitaron explicaciones internas tipo “el cliente puede...”.
+- Se cambiaron números genéricos de categorías por etiquetas útiles.
+- En móvil se ocultan textos secundarios para mejorar lectura.
+
+
+V17:
+- Loader premium nuevo para home y catálogo.
+- Progreso más elegante, duración más controlada y salida más suave.

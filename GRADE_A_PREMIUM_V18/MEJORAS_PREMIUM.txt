@@ -1,0 +1,32 @@
+MEJORAS PREMIUM — Capa aditiva (no rompe nada existente)
+=========================================================
+
+Archivos NUEVOS:
+  - enhance.css   (capa de estilos premium)
+  - enhance.js    (micro-interacciones de alto rendimiento)
+
+Cambios MÍNIMOS en HTML (solo 2 líneas por página):
+  - index.html    : <link enhance.css> en <head> + <script enhance.js defer> antes de </body>
+  - catalogo.html : igual
+
+No se tocó: styles.css, catalogo-styles.css, script.js, catalogo-script.js,
+main-cotizador.js, catalog-data.js, price-data.js ni la lógica del cotizador.
+
+QUÉ SE AGREGÓ (todo respeta prefers-reduced-motion y pointer:fine):
+  1.  Barra de progreso de scroll (top, degradado rojo→oro).
+  2.  Grano de película sutil sobre todo el sitio (textura premium).
+  3.  Reveals enriquecidos: blur-in + rise + stagger encadenado por tarjeta.
+  4.  Encabezados con entrada elegante (rise + desenfoque).
+  5.  Botones: magnetismo al cursor + ripple al click (sobre el shimmer ya existente).
+  6.  Muro de categorías: tilt 3D + spotlight que sigue el cursor + glow dorado de borde.
+  7.  Tarjetas claras (soluciones/proceso/futuro/intro): elevación + spotlight dorado.
+  8.  Navegación: subrayado animado + resaltado de sección activa (scroll-spy).
+  9.  Hero: parallax de video y contenido + barrido de luz + indicador de scroll.
+  10. Marquee con bordes difuminados y pausa al pasar el cursor.
+  11. Acentos "aurora" flotantes en secciones claras (profundidad).
+  12. Zoom Ken Burns suave en imágenes destacadas.
+  13. Botón flotante "volver arriba".
+  14. Foco accesible mejorado (navegación por teclado).
+  15. Catálogo: elevación premium en tarjetas de producto y categoría.
+
+REVERTIR (si hiciera falta): quitar las 2 líneas de enhance.* en cada HTML.
